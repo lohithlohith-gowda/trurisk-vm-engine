@@ -1,0 +1,13 @@
+assets:
+  "python:3.9-slim (debian 13.1)":
+    owner: "Core Backend Engineering"
+    exposure: "internet-facing"
+    criticality: "Tier-1"
+  web-login-gateway:
+    owner: "Identity & Access Team"
+    exposure: "internet-facing"
+    criticality: "Tier-1"
+  dev-sandbox-runner:
+    owner: "Platform DevOps"
+    exposure: "isolated-internal"
+    criticality: "Tier-3"
